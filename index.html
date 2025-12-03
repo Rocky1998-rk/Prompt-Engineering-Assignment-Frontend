@@ -1,0 +1,392 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Prompt Engineering — Frontend Assignment</title>
+  <!-- Tailwind CDN (Play CDN for quick demo) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Smooth Scroll Added -->
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+
+  <meta name="description" content="Demo page for Prompt Engineering Assignment - Front-End Intern" />
+  
+</head>
+<body class="antialiased text-gray-800 bg-gray-50">
+
+  <!-- NAVBAR -->
+  <header class="bg-white shadow">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="flex justify-between items-center py-4">
+        <div class="flex items-center space-x-3">
+          <!-- small logo -->
+          <svg class="h-8 w-8 text-indigo-600" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="18" rx="4" stroke="currentColor" stroke-width="1.5"></rect>
+            <path d="M8 12h8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path>
+          </svg>
+          <a href="#" class="text-lg font-semibold text-gray-900">PromptCraft</a>
+        </div>
+
+        <!-- desktop links -->
+        <nav class="hidden md:flex items-center space-x-6">
+          <a href="#home" class="text-gray-700 hover:text-indigo-600">Home</a>
+          <a href="#services" class="text-gray-700 hover:text-indigo-600">Services</a>
+          <a href="#about" class="text-gray-700 hover:text-indigo-600">About</a>
+          <a href="#contact" class="text-gray-700 hover:text-indigo-600">Contact</a>
+          <a href="#contact" class="ml-2 inline-flex items-center px-4 py-2 border border-indigo-600 text-indigo-600 rounded-md hover:bg-indigo-50">Get in touch</a>
+        </nav>
+
+        <!-- mobile menu button -->
+        <div class="md:hidden">
+          <button id="mobileMenuBtn" aria-label="Toggle menu" class="inline-flex items-center justify-center p-2 rounded-md focus:outline-none focus:ring-2 focus:ring-indigo-500">
+            <svg id="hamburger" class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+            </svg>
+            <svg id="closeIcon" class="h-6 w-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- mobile dropdown -->
+    <div id="mobileMenu" class="md:hidden hidden border-t border-gray-100">
+      <div class="px-4 pt-4 pb-6 space-y-3">
+        <a href="#home" class="block text-gray-700">Home</a>
+        <a href="#services" class="block text-gray-700">Services</a>
+        <a href="#about" class="block text-gray-700">About</a>
+        <a href="#contact" class="block text-gray-700">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="max-w-6xl mx-auto px-4 sm:px-6 mt-12">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+      <div>
+        <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight text-gray-900 leading-tight">
+          Build consistent UI with strong prompts<br class="hidden sm:inline">and beautiful front-end code.
+        </h1>
+        <p class="mt-4 text-lg text-gray-600 max-w-xl">
+          Create long, reusable prompts that generate responsive website sections. This demo shows the navbar, hero, services, contact form and footer — all responsive and accessible.
+        </p>
+        <div class="mt-6 flex flex-wrap gap-3">
+          <a class="inline-flex items-center px-5 py-3 bg-indigo-600 text-white rounded-md shadow hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-indigo-500" href="#contact" aria-label="Primary CTA">
+            Start a project
+          </a>
+          <a class="inline-flex items-center px-4 py-3 border border-gray-200 rounded-md hover:bg-gray-50" href="#services">See features</a>
+        </div>
+
+        <!-- small highlights -->
+        <div class="mt-8 grid grid-cols-2 gap-3 max-w-sm">
+          <div class="bg-white rounded-lg p-3 shadow-sm">
+            <h4 class="text-sm font-semibold">Reusability</h4>
+            <p class="text-xs text-gray-500">Prompts that work across tools.</p>
+          </div>
+          <div class="bg-white rounded-lg p-3 shadow-sm">
+            <h4 class="text-sm font-semibold">Responsive</h4>
+            <p class="text-xs text-gray-500">Mobile-first layouts.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="order-first md:order-last">
+        <div class="rounded-lg overflow-hidden shadow-lg">
+          <img alt="Creative workspace" class="w-full h-64 object-cover" src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=1400&auto=format&fit=crop&ixlib=rb-4.0.3&s=0b6f6f5d1741c5b8d8d0f8b66aefa6ad">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="max-w-6xl mx-auto px-4 sm:px-6 mt-20">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+      
+      <!-- Image -->
+      <img class="rounded-xl shadow-md w-full h-80 object-cover"
+        src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?q=80&w=1400&auto=format&fit=crop"
+        alt="About teamwork">
+
+      <!-- Content -->
+      <div>
+        <h2 class="text-3xl font-bold text-gray-900 mb-4">About PromptCraft</h2>
+        <p class="text-gray-600 leading-relaxed">
+          We believe in the power of prompts to shape consistent and beautiful user interfaces.
+          Our process ensures speed, reliability, accessibility, and visual perfection.
+        </p>
+
+        <ul class="mt-6 space-y-3 text-gray-700">
+          <li class="flex items-center gap-2">
+            ✔ Fully responsive across all devices
+          </li>
+          <li class="flex items-center gap-2">
+            ✔ Accessible and SEO-friendly markup
+          </li>
+          <li class="flex items-center gap-2">
+            ✔ Modern UI with minimal code
+          </li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="max-w-6xl mx-auto px-4 sm:px-6 mt-16">
+    <div class="text-center">
+      <h2 class="text-2xl font-bold">Services & Features</h2>
+      <p class="mt-2 text-gray-600">Components generated from structured prompts — consistent and reusable.</p>
+    </div>
+
+    <div class="mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <!-- Service 1 -->
+      <article class="bg-white rounded-xl p-6 shadow-sm hover:shadow-lg transform hover:-translate-y-1 transition">
+        <div class="flex items-center space-x-4">
+          <div class="p-3 bg-indigo-50 rounded-md">
+            <!-- icon -->
+            <svg class="h-6 w-6 text-indigo-600" viewBox="0 0 24 24" fill="none">
+              <path d="M12 2v4M12 18v4M4 12h4M16 12h4M5 5l3 3M16 16l3 3M5 19l3-3M16 8l3-3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div>
+            <h3 class="text-lg font-semibold">Prompt Design</h3>
+            <p class="mt-1 text-sm text-gray-600">Write long, structured prompts that produce consistent UI across tools.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- Service 2 -->
+      <article class="bg-white rounded-xl p-6 shadow-sm hover:shadow-lg transform hover:-translate-y-1 transition">
+        <div class="flex items-center space-x-4">
+          <div class="p-3 bg-indigo-50 rounded-md">
+            <svg class="h-6 w-6 text-indigo-600" viewBox="0 0 24 24" fill="none">
+              <path d="M3 12h18M12 3v18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div>
+            <h3 class="text-lg font-semibold">Responsive Layouts</h3>
+            <p class="mt-1 text-sm text-gray-600">Grid and flexible components that adapt from mobile to desktop.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- Service 3 -->
+      <article class="bg-white rounded-xl p-6 shadow-sm hover:shadow-lg transform hover:-translate-y-1 transition">
+        <div class="flex items-center space-x-4">
+          <div class="p-3 bg-indigo-50 rounded-md">
+            <svg class="h-6 w-6 text-indigo-600" viewBox="0 0 24 24" fill="none">
+              <path d="M12 6v6l4 2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div>
+            <h3 class="text-lg font-semibold">Accessible UI</h3>
+            <p class="mt-1 text-sm text-gray-600">Focus states, aria attributes, and semantic markup for accessibility.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- Service 4 -->
+      <article class="bg-white rounded-xl p-6 shadow-sm hover:shadow-lg transform hover:-translate-y-1 transition">
+        <div class="flex items-center space-x-4">
+          <div class="p-3 bg-indigo-50 rounded-md">
+            <svg class="h-6 w-6 text-indigo-600" viewBox="0 0 24 24" fill="none">
+              <path d="M4 19.5A9 9 0 1119.5 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div>
+            <h3 class="text-lg font-semibold">Fast Iteration</h3>
+            <p class="mt-1 text-sm text-gray-600">Refine prompts quickly and get updated code from AI.</p>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- CONTACT FORM -->
+  <section id="contact" class="max-w-6xl mx-auto px-4 sm:px-6 mt-16 mb-20">
+    <div class="text-center mb-8">
+      <h2 class="text-2xl font-bold">Contact & Information</h2>
+      <p class="mt-2 text-gray-600">Components generated from structured prompts — consistent and reusable.</p>
+    </div>
+
+    <div class="bg-white rounded-xl shadow p-6 md:p-10">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+        <!-- left info -->
+        <div>
+          <h2 class="text-2xl font-bold">Get in touch</h2>
+          <p class="mt-2 text-gray-600">Fill the form and we'll reply within 24 hours. This form has basic client-side validation.</p>
+
+          <dl class="mt-6 space-y-4 text-sm text-gray-600">
+            <div>
+              <dt class="font-semibold">Email</dt>
+              <dd>hello@promptcraft.example</dd>
+            </div>
+            <div>
+              <dt class="font-semibold">Phone</dt>
+              <dd>+91 98765 43210</dd>
+            </div>
+          </dl>
+        </div>
+
+        <!-- form -->
+        <div>
+          <form id="contactForm" novalidate>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+              <div>
+                <label for="name" class="block text-sm font-medium text-gray-700">Name<span class="text-red-500">*</span></label>
+                <input id="name" name="name" type="text" placeholder="Your name" required
+                       class="mt-1 block w-full rounded-md border-gray-200 shadow-sm outline-none focus:ring-indigo-500 focus:border-indigo-500"/>
+                <p class="mt-1 text-xs text-red-600 hidden" id="err-name">Please enter your name.</p>
+              </div>
+              <div>
+                <label for="email" class="block text-sm font-medium text-gray-700">Email<span class="text-red-500">*</span></label>
+                <input id="email" name="email" type="email" placeholder="you@example.com" required
+                       class="mt-1 block w-full rounded-md border-gray-200 shadow-sm outline-none focus:ring-indigo-500 focus:border-indigo-500"/>
+                <p class="mt-1 text-xs text-red-600 hidden" id="err-email">Please enter a valid email.</p>
+              </div>
+            </div>
+
+            <div class="mt-4">
+              <label for="subject" class="block text-sm font-medium text-gray-700">Subject</label>
+              <input id="subject" name="subject" type="text" placeholder="Subject"
+                     class="mt-1 block w-full rounded-md border-gray-200 shadow-sm outline-none focus:ring-indigo-500 focus:border-indigo-500"/>
+            </div>
+
+            <div class="mt-4">
+              <label for="message" class="block text-sm font-medium text-gray-700">Message<span class="text-red-500">*</span></label>
+              <textarea id="message" name="message" rows="4" required placeholder="Your message"
+                        class="mt-1 block w-full rounded-md border-gray-200 shadow-sm outline-none focus:ring-indigo-500 focus:border-indigo-500"></textarea>
+              <p class="mt-1 text-xs text-red-600 hidden" id="err-message">Please enter a message.</p>
+            </div>
+
+            <div class="mt-6">
+              <button type="submit" class="inline-flex items-center px-6 py-3 bg-indigo-600 text-white rounded-md hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                Send message
+              </button>
+              <span id="formSuccess" class="ml-4 text-sm text-green-600 hidden">Message sent (demo).</span>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-gray-900 text-gray-200">
+    <div class="max-w-6xl mx-auto px-4 py-10 sm:px-6">
+      <div class="md:flex md:justify-between">
+        <div>
+          <a href="#" class="flex items-center space-x-3">
+           <svg class="h-8 w-8 text-indigo-600" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="18" rx="4" stroke="currentColor" stroke-width="1.5"></rect>
+            <path d="M8 12h8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path>
+          </svg>
+            <span class="text-lg font-semibold">PromptCraft</span>
+          </a>
+          <p class="mt-3 text-sm text-gray-400 max-w-md">Prompts + front-end code demo for the Prompt Engineering assignment.</p>
+        </div>
+
+        <div class="mt-6 md:mt-0 grid grid-cols-2 gap-6">
+          <div>
+            <h4 class="font-semibold">Quick links</h4>
+            <ul class="mt-3 space-y-2 text-sm text-gray-400">
+              <li><a href="#home" class="hover:text-white">Home</a></li>
+              <li><a href="#services" class="hover:text-white">Services</a></li>
+              <li><a href="#about" class="hover:text-white">About</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="font-semibold">Contact</h4>
+            <ul class="mt-3 space-y-2 text-sm text-gray-400">
+              <li>hello@promptcraft.example</li>
+              <li>+91 98765 43210</li>
+            </ul>
+            <div class="mt-3 flex space-x-3">
+              <!-- social icons -->
+              <a href="#" aria-label="Twitter" class="hover:text-white"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor"><path d="M8 19c7.732 0 11.956-6.403 11.956-11.95 0-.18 0-.359-.012-.538A8.551 8.551 0 0022 4.86a8.29 8.29 0 01-2.357.646 4.117 4.117 0 001.805-2.27 8.22 8.22 0 01-2.605.996A4.104 4.104 0 0015.447 3c-2.27 0-4.11 1.838-4.11 4.103 0 .322.036.636.106.94C7.69 7.904 4.066 6.06 1.64 3.161a4.074 4.074 0 00-.556 2.063c0 1.423.725 2.68 1.824 3.414a4.09 4.09 0 01-1.86-.513v.05c0 1.99 1.415 3.647 3.297 4.02a4.12 4.12 0 01-1.852.07c.522 1.63 2.038 2.814 3.834 2.847A8.232 8.232 0 010 18.408a11.616 11.616 0 006.29 1.84"/></svg></a>
+              <a href="#" aria-label="LinkedIn" class="hover:text-white"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5C4.98 4.88 3.9 6 2.5 6S0 4.88 0 3.5 1.08 1 2.5 1 4.98 2.12 4.98 3.5zM.5 8h4V24h-4zM8.5 8h3.8v2.2h.1c.5-1 1.8-2.1 3.7-2.1 4 0 4.8 2.6 4.8 6V24h-4v-7.5c0-1.8 0-4-2.5-4s-2.9 1.9-2.9 3.9V24h-4z"/></svg></a>
+              <a href="#" aria-label="GitHub" class="hover:text-white"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.98 5.25.98 11.53c0 4.63 3 8.56 7.17 9.95.52.1.71-.23.71-.5v-1.8c-2.92.64-3.53-1.4-3.53-1.4-.48-1.2-1.17-1.52-1.17-1.52-.95-.66.07-.65.07-.65 1.04.07 1.59 1.06 1.59 1.06.93 1.6 2.44 1.14 3.03.87.09-.68.36-1.14.66-1.4-2.33-.27-4.78-1.17-4.78-5.2 0-1.15.41-2.08 1.08-2.81-.11-.27-.47-1.36.1-2.83 0 0 .88-.28 2.88 1.07a9.9 9.9 0 015.24 0c2-.35 2.88-1.07 2.88-1.07.57 1.47.21 2.56.1 2.83.67.73 1.08 1.66 1.08 2.81 0 4.04-2.46 4.92-4.8 5.18.37.32.7.95.7 1.92v2.84c0 .27.19.61.72.5 4.17-1.39 7.17-5.32 7.17-9.95C23.02 5.25 18.27.5 12 .5z"/></svg></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-8 text-sm text-gray-500 border-t border-gray-800 pt-6 text-center">
+        © <span id="year"></span> PromptCraft — All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- SCRIPTS -->
+  <script>
+    // set current year in footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // mobile menu toggle
+    const mobileBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const hamburger = document.getElementById('hamburger');
+    const closeIcon = document.getElementById('closeIcon');
+
+    mobileBtn.addEventListener('click', () => {
+      const open = !mobileMenu.classList.contains('hidden');
+      if(open){
+        mobileMenu.classList.add('hidden');
+        hamburger.classList.remove('hidden');
+        closeIcon.classList.add('hidden');
+      } else {
+        mobileMenu.classList.remove('hidden');
+        hamburger.classList.add('hidden');
+        closeIcon.classList.remove('hidden');
+      }
+    });
+
+    // simple client-side validation
+    const form = document.getElementById('contactForm');
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      // hide previous errors
+      document.getElementById('err-name').classList.add('hidden');
+      document.getElementById('err-email').classList.add('hidden');
+      document.getElementById('err-message').classList.add('hidden');
+      document.getElementById('formSuccess').classList.add('hidden');
+
+      let valid = true;
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const message = document.getElementById('message').value.trim();
+
+      if(name === ''){
+        document.getElementById('err-name').classList.remove('hidden');
+        valid = false;
+      }
+      // basic email regex
+      const emailRe = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      if(!emailRe.test(email)){
+        document.getElementById('err-email').classList.remove('hidden');
+        valid = false;
+      }
+      if(message === ''){
+        document.getElementById('err-message').classList.remove('hidden');
+        valid = false;
+      }
+
+      if(!valid) return;
+
+      // Demo behavior: show success message. Integration with backend would send via fetch.
+      document.getElementById('formSuccess').classList.remove('hidden');
+
+      // reset form after short delay (demo)
+      setTimeout(() => {
+        form.reset();
+        document.getElementById('formSuccess').classList.add('hidden');
+      }, 1000);
+    });
+  </script>
+</body>
+</html>
